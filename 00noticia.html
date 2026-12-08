@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Radio Curitiba en Español</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#f5f0e8;color:#1a1a1a}
+.header{background:#f5f0e8;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ddd;position:sticky;top:0;z-index:100}
+.logo{font-size:1.6rem;font-weight:900;letter-spacing:1px}
+.logo span{color:#c2410c}
+.freq{border:1px solid #333;padding:2px 8px;font-size:.85rem;margin-left:8px}
+    .back{background:#c2410c;color:#fff;text-decoration:none;padding:8px 16px;border-radius:6px;font-weight:700}
+.menu-btn{font-size:1.5rem;background:none;border:none;cursor:pointer}
+.menu-overlay{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.92);z-index:300;flex-direction:column;justify-content:center;align-items:center;gap:30px}
+.menu-overlay a{color:#fff;font-size:1.8rem;text-decoration:none;font-weight:800}
+.menu-overlay button{position:absolute;top:20px;right:20px;background:none;border:none;color:#fff;font-size:2rem;cursor:pointer}
+.hero{background:#2b1c17;color:#fff;padding:40px 20px;text-align:center}
+.live-tag{color:#f59e0b;font-size:.85rem;letter-spacing:2px;margin-bottom:16px}
+.hero h1{font-size:clamp(2.8rem,8vw,4.5rem);font-weight:900;line-height:.85;text-transform:uppercase}
+.hero h1 span{color:#c2410c}
+.hero p{margin-top:20px;font-size:1.1rem;max-width:600px;margin-left:auto;margin-right:auto;opacity:.85}
+.player-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:20px;margin:30px auto;max-width:520px}
+.dial{background:#2b1c17;padding:30px 20px;color:#fff;text-align:center}
+.dial img{width:100%;max-width:700px;border-radius:8px;margin-bottom:16px}
+.section{padding:50px 20px;max-width:1100px;margin:0 auto}
+.section h2{font-size:clamp(2.2rem,6vw,3.5rem);font-weight:900;text-transform:uppercase;margin-bottom:20px}
+.subtitle{color:#c2410c;font-size:.85rem;letter-spacing:2px;font-weight:700;margin-bottom:8px}
+.news-grid{display:grid;gap:20px}
+.news-item{display:grid;grid-template-columns:100px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid #ddd}
+.news-item img{width:100%;height:100px;object-fit:cover;border-radius:4px}
+.news-cat{color:#c2410c;font-size:.75rem;font-weight:700;letter-spacing:1px}
+.news-title{font-weight:800;font-size:1.15rem;margin-top:4px;text-transform:uppercase}
+.redes{background:#f5f0e8}
+.social-card{background:#2b1c17;color:#fff;padding:20px;border-radius:12px;display:flex;align-items:center;gap:16px;margin:20px 0}
+.social-card .icon{width:48px;height:48px;background:#f59e0b;border-radius:50%;display:grid;place-items:center;font-size:1.4rem}
+.social-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:20px}
+.social-box{border:1px solid #ddd;padding:20px;border-radius:12px;background:#fff}
+.footer{background:#2b1c17;color:#fff;padding:40px 20px 100px}
+.footer-inner{max-width:1100px;margin:0 auto;display:grid;gap:30px}
+.footer a{color:#fff;text-decoration:none;opacity:.8}
+.bottom-player{position:fixed;bottom:0;left:0;right:0;background:#1a120e;color:#fff;padding:12px 16px;display:flex;align-items:center;gap:12px;z-index:200;border-top:1px solid #333}
+@media(max-width:600px){
+.news-item{grid-template-columns:80px 1fr}
+.hero h1{font-size:2.4rem}
+}
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">RCE <span></span> <span class="freq">Noticias</span></div>
+  <a href="/index.html" class="back">← Volver</a>
+</header>
+
+<section class="section" id="noticias">
+  <a href="00noticia.html" style="text-decoration:none; color:inherit;"><h2>NOTICIAS</h2>
+  <div class="news-grid">
+    <div class="news-grid">
+  <a href="noticia1.html" style="text-decoration:none; color:inherit;">
+    <div class="news-item">
+      <img src="imagen0.webp" alt="" style="width:100%; max-width:420px; border-radius:12px; flex:1;">
+      <div>
+        <div class="news-cat">RCE · 7 DE DICIEMBRE DE 2026</div>
+        <div class="news-title">Radio Curitiba en Español ya está en el aire y estrena su nueva página web</div>
+      </div>
+    </div>
+  </a>
+
+  <a href="noticia2.html" style="text-decoration:none; color:inherit;">
+    <div class="news-item">
+      <img src="imagen2.webp" alt="" style="width:100%; max-width:420px; border-radius:12px; flex:1;">
+      <div>
+        <div class="news-cat">RCE · 7 DE DICIEMBRE DE 2026</div>
+        <div class="news-title">“Avenida Brasil 2” comenzará con el duelo y el nuevo villano en la trama central</div>
+      </div>
+    </div>
+  </a>
+
+  <a href="noticia3.html" style="text-decoration:none; color:inherit;">
+    <div class="news-item">
+      <img src="imagen3.webp" alt="" style="width:100%; max-width:420px; border-radius:12px; flex:1;">
+      <div>
+        <div class="news-cat">RCE · 7 DE DICIEMBRE DE 2026</div>
+        <div class="news-title">Jesse Huerta dice adiós a Jesse & Joy tras 20 años y dedica emotivo mensaje a Joy</div>
+      </div>
+    </div>
+  </a>
+</div>
+      </div>
+    </div>
+  </div>
+</section>
