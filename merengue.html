@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mix de Merengues | Radio Curitiba en Español</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#f5f0e8;color:#1a1a1a;line-height:1.6}
+.header{background:#f5f0e8;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ddd;position:sticky;top:0;z-index:100}
+.logo{font-size:1.6rem;font-weight:900;letter-spacing:1px}
+.logo span{color:#c2410c}
+.freq{border:1px solid #333;padding:2px 8px;font-size:.85rem;margin-left:8px}
+.back{background:#c2410c;color:#fff;text-decoration:none;padding:8px 16px;border-radius:6px;font-weight:700}
+.article{max-width:800px;margin:40px auto;padding:0 20px}
+.logo-programa{width:120px;display:block;margin:0 auto 16px}
+.category{color:#c2410c;font-size:.85rem;font-weight:700;letter-spacing:1px;margin-bottom:8px;text-align:center}
+.article h1{font-size:clamp(1.8rem,5vw,2.8rem);font-weight:900;text-transform:uppercase;margin-bottom:24px;line-height:1.1;text-align:center}
+.video-container{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;margin:20px 0 30px}
+.video-container iframe{position:absolute;top:0;left:0;width:100%;height:100%}
+.footer{background:#2b1c17;color:#fff;padding:40px 20px;text-align:center;margin-top:60px}
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">RCE <span class="freq">Mixes</span></div>
+  <a href="/" class="back">← Inicio</a>
+</header>
+
+<article class="article">
+  <img src="gigante.png" alt="La Gigante" class="logo-programa">
+  
+  <div class="category">LA GIGANTE · MIX</div>
+  <h1>Mix de Merengues: Regalo musical de La Gigante</h1>
+
+  <div class="video-container">
+    <iframe 
+      src="https://www.youtube.com/embed/CQDUtTDEtyo" 
+      frameborder="0" 
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <p style="text-align:center;opacity:.7">Disfruta este mix de merengues preparado especialmente por La Gigante.</p>
+</article>
+
+<footer class="footer">
+  <div class="logo" style="color:#fff">RADIO <span>CURITIBA</span> <span class="freq">en Español</span></div>
+  <p style="margin-top:12px;opacity:.7">© 2026 Radio Curitiba en Español</p>
+</footer>
+
+<script>
+// Confeti simple al cargar
+(function(){
+  const colors = ['#c2410c','#f59e0b','#fff','#2b1c17'];
+  for(let i=0;i<40;i++){
+    const c = document.createElement('div');
+    c.style.cssText = `position:fixed;width:8px;height:8px;background:\( {colors[i%4]};left: \){Math.random()*100}%;top:-10px;border-radius:2px;animation:fall ${2+Math.random()*3}s linear forwards;z-index:9999`;
+    document.body.appendChild(c);
+  }
+  const style = document.createElement('style');
+  style.textContent = '@keyframes fall{to{transform:translateY(100vh) rotate(360deg);opacity:0}}';
+  document.head.appendChild(style);
+})();
+</script>
+</body>
+</html>
