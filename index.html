@@ -28,7 +28,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .hero p{margin-top:20px;font-size:1.1rem;max-width:600px;margin-left:auto;margin-right:auto;opacity:.85}
 .player-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:20px;margin:30px auto;max-width:520px}
 .dial{background:#2b1c17;padding:30px 20px;color:#fff;text-align:center}
-.dial img{width:100%;max-width:700px;border-radius:8px;margin-bottom:16px}
 .section{padding:50px 20px;max-width:1100px;margin:0 auto}
 .section h2{font-size:clamp(2.2rem,6vw,3.5rem);font-weight:900;text-transform:uppercase;margin-bottom:20px}
 .subtitle{color:#c2410c;font-size:.85rem;letter-spacing:2px;font-weight:700;margin-bottom:8px}
@@ -38,14 +37,13 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .news-cat{color:#c2410c;font-size:.75rem;font-weight:700;letter-spacing:1px}
 .news-title{font-weight:800;font-size:1.15rem;margin-top:4px;text-transform:uppercase}
 .redes{background:#f5f0e8}
-.social-card{background:#2b1c17;color:#fff;padding:20px;border-radius:12px;display:flex;align-items:center;gap:16px;margin:20px 0}
-.social-card .icon{width:48px;height:48px;background:#f59e0b;border-radius:50%;display:grid;place-items:center;font-size:1.4rem}
-.social-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:20px}
 .social-box{border:1px solid #ddd;padding:20px;border-radius:12px;background:#fff}
 .footer{background:#2b1c17;color:#fff;padding:40px 20px 100px}
 .footer-inner{max-width:1100px;margin:0 auto;display:grid;gap:30px}
 .footer a{color:#fff;text-decoration:none;opacity:.8}
-.bottom-player{position:fixed;bottom:0;left:0;right:0;background:#1a120e;color:#fff;padding:12px 16px;display:flex;align-items:center;gap:12px;z-index:200;border-top:1px solid #333}
+.bottom-player{position:fixed;bottom:0;left:0;right:0;background:#1a120e;color:#fff;padding:12px 16px;display:flex;align-items:center;justify-content:center;z-index:200;border-top:1px solid #333}
+.prog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.prog-card{background:#2b1c17;color:#fff;padding:20px;border-radius:12px}
 @media(max-width:600px){
 .news-item{grid-template-columns:80px 1fr}
 .hero h1{font-size:2.4rem}
@@ -90,59 +88,62 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 </div>
 
 <section class="section" id="programacion">
-  <div class="subtitle"></div>
   <h2>PROGRAMACIÓN</h2>
-  <p style="margin-bottom:20px;font-weight:700"></p>
-  <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:16px; max-width:100%;">
+  <div class="prog-grid">
     <a href="merengue.html" style="text-decoration:none; color:inherit;">
-  <div style="background:#2b1c17;color:#fff;padding:20px;border-radius:12px">
-    <div style="background:#2b1c17;color:#fff;padding:20px;border-radius:12px">
-      <div style="background:#c2410c;display:inline-block;padding:4px 10px;border-radius:4px;font-size:.75rem;margin:8px 0">60MIN</div>
-      <div style="font-size:1.6rem;font-weight:800">LA GIGANTE</div>
-      <div>Con Yanis Rodríguez Celdeiro</div>
-      <div style="color:#f59e0b;margin-top:8px;font-size:.85rem">REVISTA MUSICAL</div>
-  </div>
+      <div class="prog-card">
+        <div style="background:#c2410c;display:inline-block;padding:4px 10px;border-radius:4px;font-size:.75rem;margin-bottom:8px">60MIN</div>
+        <div style="font-size:1.6rem;font-weight:800">LA GIGANTE</div>
+        <div>Con Yanis Rodríguez Celdeiro</div>
+        <div style="color:#f59e0b;margin-top:8px;font-size:.85rem">REVISTA MUSICAL</div>
+      </div>
     </a>
-    
-    <div style="background:#2b1c17;color:#fff;padding:20px;border-radius:12px">
-     <div style="background:#c2410c;display:inline-block;padding:4px 10px;border-radius:4px;font-size:.75rem;margin:8px 0">20MIN</div>
-      <div style="font-size:1.3rem;font-weight:800;margin-top:8px">NOVELAS CUBANAS</div>
+
+    <div class="prog-card">
+      <div style="background:#c2410c;display:inline-block;padding:4px 10px;border-radius:4px;font-size:.75rem;margin-bottom:8px">20MIN</div>
+      <div style="font-size:1.3rem;font-weight:800">NOVELAS CUBANAS</div>
       <div>Grupo Dramático Nino Moncada</div>
       <div style="color:#f59e0b;margin-top:8px;font-size:.85rem">DRAMATIZADO</div>
     </div>
-    <div style="background:#2b1c17;color:#fff;padding:20px;border-radius:12px">
-     <div style="background:#00962B;display:inline-block;padding:4px 10px;border-radius:4px;font-size:.75rem;margin:8px 0">ESTRENO</div>
+
+    <div class="prog-card">
+      <div style="background:#00962B;display:inline-block;padding:4px 10px;border-radius:4px;font-size:.75rem;margin-bottom:8px">ESTRENO</div>
       <div style="font-size:1.6rem;font-weight:800">VOCES DE ESTUDIO</div>
       <div>PROXIMAMENTE</div>
       <div style="color:#f59e0b;margin-top:8px;font-size:.85rem">MUSICAL CON ENTREVISTAS</div>
     </div>
-    <div style="background:#2b1c17;color:#fff;padding:20px;border-radius:12px">
-     <div style="background:#c2410c;display:inline-block;padding:4px 10px;border-radius:4px;font-size:.75rem;margin:8px 0">30MIN</div>
-      <div style="font-size:1.3rem;font-weight:800;margin-top:8px">DISPARO AL CORAZÓN</div>
+
+    <div class="prog-card">
+      <div style="background:#c2410c;display:inline-block;padding:4px 10px;border-radius:4px;font-size:.75rem;margin-bottom:8px">30MIN</div>
+      <div style="font-size:1.3rem;font-weight:800">DISPARO AL CORAZÓN</div>
       <div>Con Lesli Rodríguez Soto</div>
       <div style="color:#f59e0b;margin-top:8px;font-size:.85rem">MÚSICA ROMÁNTICA</div>
     </div>
-    <div style="background:#2b1c17;color:#fff;padding:20px;border-radius:12px">
-     <div style="background:#c2410c;display:inline-block;padding:4px 10px;border-radius:4px;font-size:.75rem;margin:8px 0">30MIN</div>
-      <div style="font-size:1.3rem;font-weight:800;margin-top:8px">POR EL MAR DE LAS ANTILLAS</div>
+
+    <div class="prog-card">
+      <div style="background:#c2410c;display:inline-block;padding:4px 10px;border-radius:4px;font-size:.75rem;margin-bottom:8px">30MIN</div>
+      <div style="font-size:1.3rem;font-weight:800">POR EL MAR DE LAS ANTILLAS</div>
       <div>Con Yodaxi Cardoso y Marco Ramírez</div>
       <div style="color:#f59e0b;margin-top:8px;font-size:.85rem">PROGRAMA INFANTIL</div>
-     </div>
-    <div style="background:#2b1c17;color:#fff;padding:20px;border-radius:12px">
-     <div style="background:#c2410c;display:inline-block;padding:4px 10px;border-radius:4px;font-size:.75rem;margin:8px 0">30MIN</div>
-      <div style="font-size:1.3rem;font-weight:800;margin-top:8px">MI TIEMPO CON DIOS</div>
+    </div>
+
+    <div class="prog-card">
+      <div style="background:#c2410c;display:inline-block;padding:4px 10px;border-radius:4px;font-size:.75rem;margin-bottom:8px">30MIN</div>
+      <div style="font-size:1.3rem;font-weight:800">MI TIEMPO CON DIOS</div>
       <div>Con José Luis Piña</div>
       <div style="color:#f59e0b;margin-top:8px;font-size:.85rem">PROGRAMA CRISTIANO</div>
-         </div>
-    <div style="background:#2b1c17;color:#fff;padding:20px;border-radius:12px">
-     <div style="background:#c2410c;display:inline-block;padding:4px 10px;border-radius:4px;font-size:.75rem;margin:8px 0">10MIN</div>
-      <div style="font-size:1.3rem;font-weight:800;margin-top:8px">APRENDIENDO PORTUGUÉS</div>
+    </div>
+
+    <div class="prog-card">
+      <div style="background:#c2410c;display:inline-block;padding:4px 10px;border-radius:4px;font-size:.75rem;margin-bottom:8px">10MIN</div>
+      <div style="font-size:1.3rem;font-weight:800">APRENDIENDO PORTUGUÉS</div>
       <div>Con Marcel Rodríguez</div>
       <div style="color:#f59e0b;margin-top:8px;font-size:.85rem">PROGRAMA EDUCATIVO</div>
-     </div>
-    <div style="background:#2b1c17;color:#fff;padding:20px;border-radius:12px">
-     <div style="background:#c2410c;display:inline-block;padding:4px 10px;border-radius:4px;font-size:.75rem;margin:8px 0">30MIN</div>
-      <div style="font-size:1.3rem;font-weight:800;margin-top:8px">FARÁNDULA.COM</div>
+    </div>
+
+    <div class="prog-card">
+      <div style="background:#c2410c;display:inline-block;padding:4px 10px;border-radius:4px;font-size:.75rem;margin-bottom:8px">30MIN</div>
+      <div style="font-size:1.3rem;font-weight:800">FARÁNDULA.COM</div>
       <div>Los 40</div>
       <div style="color:#f59e0b;margin-top:8px;font-size:.85rem">PROGRAMA MUSICAL</div>
     </div>
@@ -150,49 +151,43 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 </section>
 
 <section class="section" id="noticias">
-  <a href="noticias/00noticia.html" style="text-decoration:none; color:inherit;"><h2>NOTICIAS</h2>
+  <h2>NOTICIAS</h2>
   <div class="news-grid">
-    <div class="news-grid">
-  <a href="noticias/noticia1.html" style="text-decoration:none; color:inherit;">
-    <div class="news-item">
-      <img src="noticias/imagen0.webp" alt="">
-      <div>
-        <div class="news-cat">RCE · 7 DE DICIEMBRE DE 2026</div>
-        <div class="news-title">Radio Curitiba en Español ya está en el aire y estrena su nueva página web</div>
+    <a href="noticias/noticia1.html" style="text-decoration:none; color:inherit;">
+      <div class="news-item">
+        <img src="noticias/imagen0.webp" alt="">
+        <div>
+          <div class="news-cat">RCE · 7 DE DICIEMBRE DE 2026</div>
+          <div class="news-title">Radio Curitiba en Español ya está en el aire y estrena su nueva página web</div>
+        </div>
       </div>
-    </div>
-  </a>
+    </a>
 
-  <a href="noticias/noticia2.html" style="text-decoration:none; color:inherit;">
-    <div class="news-item">
-      <img src="noticias/imagen2.webp" alt="">
-      <div>
-        <div class="news-cat">RCE · 7 DE DICIEMBRE DE 2026</div>
-        <div class="news-title">“Avenida Brasil 2” comenzará con el duelo y el nuevo villano en la trama central</div>
+    <a href="noticias/noticia2.html" style="text-decoration:none; color:inherit;">
+      <div class="news-item">
+        <img src="noticias/imagen2.webp" alt="">
+        <div>
+          <div class="news-cat">RCE · 7 DE DICIEMBRE DE 2026</div>
+          <div class="news-title">“Avenida Brasil 2” comenzará con el duelo y el nuevo villano en la trama central</div>
+        </div>
       </div>
-    </div>
-  </a>
+    </a>
 
-  <a href="noticias/noticia3.html" style="text-decoration:none; color:inherit;">
-    <div class="news-item">
-      <img src="noticias/imagen3.webp" alt="">
-      <div>
-        <div class="news-cat">RCE · 7 DE DICIEMBRE DE 2026</div>
-        <div class="news-title">Jesse Huerta dice adiós a Jesse & Joy tras 20 años y dedica emotivo mensaje a Joy</div>
+    <a href="noticias/noticia3.html" style="text-decoration:none; color:inherit;">
+      <div class="news-item">
+        <img src="noticias/imagen3.webp" alt="">
+        <div>
+          <div class="news-cat">RCE · 7 DE DICIEMBRE DE 2026</div>
+          <div class="news-title">Jesse Huerta dice adiós a Jesse & Joy tras 20 años y dedica emotivo mensaje a Joy</div>
+        </div>
       </div>
-    </div>
-  </a>
-</div>
-      </div>
-    </div>
+    </a>
   </div>
 </section>
 
 <section class="section redes" id="redes">
   <h2>REDES</h2>
-
   <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:16px;">
-    
     <a href="https://www.facebook.com/p/Radio-Curitiba-en-Español-61597117382683/" target="_blank" style="text-decoration:none; color:inherit;">
       <div class="social-box">
         <div><img src="iconos/face.png" style="width:40px; height:40px; object-fit:contain;"></div>
@@ -208,59 +203,50 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
         <div>Radio Curitiba en Español</div>
       </div>
     </a>
-
   </div>
 </section>
 
 <footer class="footer">
   <div class="footer-inner">
     <div>
-      <div class="logo" style="color:#fff">RADIO CURITIBA<span> EN ESAÑOL</span> </div>
+      <div class="logo" style="color:#fff">RADIO CURITIBA<span> EN ESPAÑOL</span></div>
       <p style="margin-top:12px;opacity:.7;max-width:400px">Emisora de radio en español. Programación variada con música, informaciones y entretenimento. Transmisión desde la ciudad de Curitiba, estado de Paraná en el sur de Brasil.</p>
     </div>
     <div>
-  <div style="color:#f59e0b;font-weight:700;letter-spacing:2px;margin-bottom:12px">CONTÁCTANOS</div>
-  <div>
-    <a href="mailto:radiocuritiba.br@gmail.com" style="color:inherit; text-decoration:none;">
-      ✉️ radiocuritiba.br@gmail.com
-    </a>
-  </div>
-    <div>
-         <div>
+      <div style="color:#f59e0b;font-weight:700;letter-spacing:2px;margin-bottom:12px">CONTÁCTANOS</div>
+      <div>
+        <a href="mailto:radiocuritiba.br@gmail.com" style="color:inherit; text-decoration:none;">
+          ✉️ radiocuritiba.br@gmail.com
+        </a>
+      </div>
       <div style="color:#f59e0b;font-weight:700;letter-spacing:2px;margin-top:30px;margin-bottom:12px">ESTUDIO CENTRAL</div>
-     <p style="margin-top:4px;opacity:.7;max-width:400px">José Luis Piña</p>
+      <p style="margin-top:4px;opacity:.7">José Luis Piña</p>
+      <p style="margin-top:4px;opacity:.7">Ángel López</p>
+      <p style="margin-top:4px;opacity:.7">Lesli Rodríguez</p>
+      <p style="margin-top:4px;opacity:.7">Marco Ramírez</p>
+      <p style="margin-top:4px;opacity:.7">Yanis Rodríguez</p>
+      <p style="margin-top:4px;opacity:.7">Yaniel Castillo</p>
     </div>
-      <p style="margin-top:4px;opacity:.7;max-width:400px">Ángel López</p>
-    </div>
-        <p style="margin-top:4px;opacity:.7;max-width:400px">Lesli Rodríguez</p>
-    </div>
-        <p style="margin-top:4px;opacity:.7;max-width:400px">Marco Ramírez</p>
-    </div>
-      <p style="margin-top:4px;opacity:.7;max-width:400px">Yanis Rodríguez</p>
-    <p style="margin-top:4px;opacity:.7;max-width:400px">Yaniel Castillo</p>
   </div>
   <div style="text-align:center;margin-top:40px;opacity:.5;font-size:.85rem">© 2026 Radio Curitiba en Español. Tu emisora de preferencia.</div>
 </footer>
 
-<div class="bottom-player" style="background:#2b1c17; padding:16px; text-align:center;">
+<div class="bottom-player">
   <a href="https://www.mediafire.com/file/dadfoh72sohh0y7/_RCEv02_20474273.apk/file" target="_blank" style="display:inline-flex; align-items:center; gap:10px; background:#c2410c; color:#fff; padding:12px 22px; border-radius:50px; text-decoration:none; font-size:1.05rem; font-weight:700;">
-  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-    <polyline points="7 10 12 15 17 10"></polyline>
-    <line x1="12" y1="15" x2="12" y2="3"></line>
-  </svg>
-  DESCARGAR APP
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+      <polyline points="7 10 12 15 17 10"></polyline>
+      <line x1="12" y1="15" x2="12" y2="3"></line>
+    </svg>
+    DESCARGAR APP
   </a>
+</div>
 
 <script src="//cdn.cloud.caster.fm//widgets/embed.js"></script>
 <script>
 function toggleMenu() {
   const menu = document.getElementById('menuOverlay');
-  if (menu.style.display === 'flex') {
-    menu.style.display = 'none';
-  } else {
-    menu.style.display = 'flex';
-  }
+  menu.style.display = (menu.style.display === 'flex') ? 'none' : 'flex';
 }
 </script>
 </body>
