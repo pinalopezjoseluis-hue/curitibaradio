@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta property="og:title" content="Ahora el Mundo: las principales noticias de la semana">
+  <meta property="og:description" content="Resumen semanal de Radio Curitiba en Español con las noticias más destacadas de Argentina, Shanghái, Países Bajos, Brasil, México, España, Perú, Chile y el mundo.">
+  <meta property="og:image" content="https://curitibaradio.com.br/noticias/imagen4.webp">
+  <meta property="og:url" content="https://curitibaradio.com.br/noticias/noticia4.html">
+  <meta property="og:type" content="article">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ahora el Mundo | Radio Curitiba en Español</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#f5f0e8;color:#1a1a1a;line-height:1.6}
+    .header{background:#f5f0e8;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ddd;position:sticky;top:0;z-index:100}
+    .logo{font-size:1.6rem;font-weight:900;letter-spacing:1px}
+    .logo span{color:#c2410c}
+    .freq{border:1px solid #333;padding:2px 8px;font-size:.85rem;margin-left:8px}
+    .back{background:#c2410c;color:#fff;text-decoration:none;padding:8px 16px;border-radius:6px;font-weight:700}
+    .article{max-width:800px;margin:40px auto;padding:0 20px}
+    .article img{width:100%;border-radius:12px;margin-bottom:24px}
+    .category{color:#c2410c;font-size:.85rem;font-weight:700;letter-spacing:1px;margin-bottom:8px}
+    .pais{color:#c2410c;font-size:1.8rem;font-weight:900;text-transform:uppercase;margin:48px 0 16px;letter-spacing:1px}
+    .article h1{font-size:clamp(1.8rem,5vw,2.8rem);font-weight:900;text-transform:uppercase;margin-bottom:16px;line-height:1.1}
+    .meta{opacity:.6;font-size:.9rem;margin-bottom:24px}
+    .article p{margin-bottom:18px;font-size:1.05rem}
+    .video-container{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin:20px 0 28px;border-radius:12px;background:#000}
+    .video-container iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+    .footer{background:#2b1c17;color:#fff;padding:40px 20px;text-align:center;margin-top:60px}
+  </style>
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">RCE <span></span> <span class="freq">Noticias</span></div>
+  <a href="/index.html" class="back">← Inicio</a>
+</header>
+
+<article class="article">
+  <div class="category">RCE · 13 DE DICIEMBRE DE 2026</div>
+  <h1>Ahora el Mundo: las principales noticias de la semana</h1>
+  <div class="meta">Por Redacción RCE · Marco Antonio Ramírez</div>
+  
+  <p>Un recorrido por las historias que marcaron la semana en distintos rincones del planeta. Desde historias personales que conmovieron hasta grandes eventos culturales, deportivos y de conservación.</p>
+
+  <!-- ARGENTINA -->
+  <h2 class="pais">Argentina</h2>
+  <div class="video-container">
+    <iframe src="https://www.youtube.com/embed/Qkm2D4JbRzo" title="Argentina" allowfullscreen></iframe>
+  </div>
+  <p>La artista tucumana Florencia Schmed, de 25 años, conmovió a millones al escuchar por primera vez con claridad a los Beatles gracias a unos audífonos. Descubrió en 2022 una pérdida auditiva severa mientras se preparaba para estudiar teatro. El video se volvió viral.</p>
+
+  <!-- SHANGHÁI -->
+  <h2 class="pais">Shanghái</h2>
+  <div class="video-container">
+    <iframe src="https://www.youtube.com/embed/YeeHfluqo3c" title="Shanghái" allowfullscreen></iframe>
+  </div>
+  <p>Shanghái apuesta por el consumo de servicios y experiencias de alta calidad. Tras la Conferencia Central de Trabajo Económico en Beijing, la ciudad potencia nuevos motores de crecimiento y mejora sus zonas comerciales para atraer más visitantes.</p>
+
+  <!-- PAÍSES BAJOS -->
+  <h2 class="pais">Países Bajos</h2>
+  <div class="video-container">
+    <iframe src="https://www.youtube.com/embed/jZSqUTdzFqk" title="Países Bajos" allowfullscreen></iframe>
+  </div>
+  <p>Se cumplen 30 años de cooperación para proteger al panda gigante. Desde el zoológico Ouwehands, Wu Wen y Xing Ya han acercado la magia de esta especie a millones de visitantes.</p>
+
+  <!-- BRASIL -->
+  <h2 class="pais">Brasil</h2>
+  <div class="video-container">
+    <iframe src="https://www.youtube.com/embed/OO0maz56LTk" title="Brasil" allowfullscreen></iframe>
+  </div>
+  <p>En Río de Janeiro se realizó el sorteo de la Copa Mundial Femenina de 2027, la primera en Sudamérica. El partido inaugural será el 24 de junio en el Maracaná. Ya se conocen los rivales de España, Brasil, Colombia, México y Estados Unidos.</p>
+
+  <!-- MÉXICO -->
+  <h2 class="pais">México</h2>
+  <div class="video-container">
+    <iframe src="https://www.youtube.com/embed/C2Mxy383_50" title="México" allowfullscreen></iframe>
+  </div>
+  <p>Activistas ambientales recurrieron a los tribunales para proteger a la vaquita marina. La reducción del área donde se prohíben las redes de enmalle desató una disputa judicial para salvar a esta especie en peligro crítico.</p>
+
+  <!-- ESPAÑA -->
+  <h2 class="pais">España</h2>
+  <div class="video-container">
+    <iframe src="https://www.youtube.com/embed/FYP67qhPtVA" title="España" allowfullscreen></iframe>
+  </div>
+  <p>En Utrera (Sevilla) se sortea la cesta de Navidad más grande de Europa, valorada en más de un millón de euros. Incluye un apartamento en la playa, vehículos, lingotes de oro, jamones y más de 300 premios.</p>
+
+  <!-- PERÚ -->
+  <h2 class="pais">Perú</h2>
+  <div class="video-container">
+    <iframe src="https://www.youtube.com/embed/ghICnvRN8ug" title="Perú" allowfullscreen></iframe>
+  </div>
+  <p>En Lima descubrieron a Panchita, la momia más antigua de la ciudad, con más de 6.500 años. Hallada en la Huaca La Florida, aporta valiosa información sobre las primeras sociedades de la costa central peruana.</p>
+
+  <!-- CHILE -->
+  <h2 class="pais">Chile</h2>
+  <div class="video-container">
+    <iframe src="https://www.youtube.com/embed/4mtCoilC3I4" title="Chile" allowfullscreen></iframe>
+  </div>
+  <p>Un coleccionista chileno adquirió el icónico “vestido de la venganza” de Lady Di por casi 6 millones de dólares. El vestido negro sin hombros de 1994 formará parte del Museo de la Moda y se exhibirá en París en 2027.</p>
+
+  <!-- MUNDO -->
+  <h2 class="pais">Mundo</h2>
+  <div class="video-container">
+    <iframe src="https://www.youtube.com/embed/6Pu968DBNvw" title="Mundo" allowfullscreen></iframe>
+  </div>
+  <p>Keiner José Granados, de 17 años, enfrenta elefantiasis en una pierna desde hace siete años tras la picadura de un mosquito. Ya inició tratamiento y espera una cirugía para recuperar movilidad y retomar el baloncesto.</p>
+
+  <p style="margin-top:48px;font-style:italic;opacity:.8;">Guion y jefe de núcleo: José Luis Piña.</p>
+</article>
+
+<footer class="footer">
+  <div class="logo" style="color:#fff">RADIO <span>CURITIBA</span> <span class="freq">en Español</span></div>
+  <p style="margin-top:12px;opacity:.7">© 2026 Radio Curitiba en Español</p>
+</footer>
+
+</body>
+</html>
