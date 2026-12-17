@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta property="og:title" content="Radio Curitiba en Español llega a MyTuner y amplía su alcance entre la comunidad hispana.">
+<meta property="og:description" content="La plataforma internacional MyTuner Radio incorporó nuestra señal en su sitio oficial.">
+<meta property="og:image" content="https://curitibaradio.com.br/noticias/imagen2.webp">
+<meta property="og:url" content="https://curitibaradio.com.br/noticias/noticia04.html">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Noticia | Radio Curitiba en Español</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#f5f0e8;color:#1a1a1a;line-height:1.6}
+.header{background:#f5f0e8;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ddd;position:sticky;top:0;z-index:100}
+.logo{font-size:1.6rem;font-weight:900;letter-spacing:1px}
+.logo span{color:#c2410c}
+.freq{border:1px solid #333;padding:2px 8px;font-size:.85rem;margin-left:8px}
+.back{background:#c2410c;color:#fff;text-decoration:none;padding:8px 16px;border-radius:6px;font-weight:700}
+.article{max-width:800px;margin:40px auto;padding:0 20px}
+.article img{width:100%;border-radius:12px;margin-bottom:24px}
+.category{color:#c2410c;font-size:.85rem;font-weight:700;letter-spacing:1px;margin-bottom:8px}
+.article h1{font-size:clamp(1.8rem,5vw,2.8rem);font-weight:900;text-transform:uppercase;margin-bottom:16px;line-height:1.1}
+.meta{opacity:.6;font-size:.9rem;margin-bottom:24px}
+.article p{margin-bottom:18px;font-size:1.05rem}
+.footer{background:#2b1c17;color:#fff;padding:40px 20px;text-align:center;margin-top:60px}
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">RCE <span></span> <span class="freq">Noticias</span></div>
+  <a href="/index.html" class="back">← Inicio</a>
+</header>
+
+<article class="article">
+  <img src="imagen2.webp" alt="Imagen de la noticia">
+  
+  <div class="category">RCE · 17 DE DICIEMBRE DE 2026</div>
+  <h1>Radio Curitiba en Español llega a MyTuner y amplía su alcance entre la comunidad hispana.</h1>
+  <div class="meta">Por Redacción RCE</div>
+  
+  <p>Radio Curitiba en Español (RCE) amaneció este jueves con una noticia que celebran tanto su equipo de realización como sus oyentes: la plataforma internacional MyTuner Radio incorporó su señal en su sitio oficial.</p>
+
+<p>MyTuner, que reúne más de 50.000 emisoras de radio de más de 200 países y territorios, es una de las aplicaciones y directorios de radio online más utilizados en el mundo. Está disponible en móviles, computadoras, televisores inteligentes y, de forma especialmente relevante, en sistemas de autos conectados (Android Auto y Apple CarPlay). Su inclusión representa para RCE una vía concreta para llegar más allá de su página web y de las redes sociales</p>
+
+    <p>RCE se define como “la voz de los hispanos en el Gigante Suramericano”. Transmite las 24 horas desde Curitiba, capital del estado de Paraná, con una programación variada de música, información, entretenimiento y contenidos de utilidad práctica. Según su sitio oficial (curitibaradio.com.br), la emisora ya está en el aire y estrenó recientemente su página web.</p>
+
+<p>Entre sus programas figuran La Gigante, revista musical conducida por Yanis Rodríguez Celdeiro; Ahora el Mundo, informativo a cargo de Marco Antonio Ramírez; Disparo al Corazón, dedicado a la música romántica con Lesli Rodríguez Soto; Aprendiendo Portugués, espacio educativo de Marcel Rodríguez; y Mi Tiempo con Dios, de carácter cristiano, con Victor de Miranda. También cuentan con espacios musicales, documentales y tienen en preparación un programa infantil (La Llave de los Sueños).</p>
+
+<p>El nacimiento y consolidación de una radio en español desde Curitiba no es casual. En los últimos años la capital paranaense se ha convertido en uno de los principales destinos de migrantes y refugiados hispanohablantes en Brasil, especialmente venezolanos y cubanos. Informes de la propia ciudad y del estado de Paraná muestran un aumento sostenido de esta población, que ya se hace notar en el espacio público, en las escuelas, en el mercado de trabajo y en la vida cotidiana. En este escenario, contar con un medio que hable en su idioma, ofrezca noticias, cultura, música y herramientas de integración (como el aprendizaje del portugués) responde a una necesidad real de la comunidad.</p>
+
+<p>El anuncio de MyTuner llega en un momento en que el consumo de radio ha cambiado de manera definitiva. Ya no se limita al aparato de la casa: se escucha en el trayecto al trabajo, en el auto, mientras se realiza otra actividad en el teléfono o en la tablet. Para una emisora independiente y de nicho como RCE, estar presente en plataformas globales multiplica las posibilidades de que un hispanohablante en Curitiba, en otra ciudad de Brasil, o incluso en el extranjero, la encuentre con un simple clic o búsqueda.</p>
+
+<p>“Una alternativa más para escuchar tu emisora se convierte en oportunidades para llegar a cada rinconcito y ofrecer nuestra programación realizada con tanto cariño”, resume el equipo de RCE en su comunicado. La frase captura bien el sentido del paso: no se trata solo de un listado técnico, sino de ampliar el territorio sonoro de una radio que busca acompañar a la comunidad hispana en su vida diaria en Brasil.</p>
+
+<p>Los oyentes pueden buscar “Radio Curitiba en Español” o “RCE” tanto en el sitio web de MyTuner como en su aplicación, o seguirla directamente desde curitibaradio.com.br. Con este nuevo canal, la emisora refuerza su presencia digital en un momento de expansión de la comunidad a la que se dirige.</p>
+
+</article>
+
+<footer class="footer">
+  <div class="logo" style="color:#fff">RADIO <span>CURITIBA</span> <span class="freq">en Español</span></div>
+  <p style="margin-top:12px;opacity:.7">© 2026 Radio Curitiba en Español</p>
+</footer>
+
+</body>
+</html>
